@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Pop-Up Engine</title>
+  <rect width="32" height="32" rx="8" fill="#15173a"/>
+  <g transform="translate(3 2.6) scale(0.65)">
+    <path d="M8 6h12v12H3z" fill="#1F6F6B"/>
+    <path d="M20 6h12l5 12H20z" fill="#C4532F"/>
+    <path d="M3 18h8.5a4.25 4.25 0 0 1-8.5 0zM11.5 18H20a4.25 4.25 0 0 1-8.5 0z" fill="#1F6F6B"/>
+    <path d="M20 18h8.5a4.25 4.25 0 0 1-8.5 0zM28.5 18H37a4.25 4.25 0 0 1-8.5 0z" fill="#C4532F"/>
+    <path d="M14.5 37v-7a5.5 5.5 0 0 1 11 0v7z" fill="#F4E3C3" stroke="#C4532F" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+</svg>

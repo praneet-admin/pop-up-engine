@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>Pop-Up Engine</title>
+  <!-- A shop awning: the café's half (teal) and the bakery's half (brick) meet over an open, lit door (the pop-up). -->
+  <path d="M8 6h12v12H3z" fill="#1F6F6B"/>
+  <path d="M20 6h12l5 12H20z" fill="#C4532F"/>
+  <path d="M3 18h8.5a4.25 4.25 0 0 1-8.5 0zM11.5 18H20a4.25 4.25 0 0 1-8.5 0z" fill="#1F6F6B"/>
+  <path d="M20 18h8.5a4.25 4.25 0 0 1-8.5 0zM28.5 18H37a4.25 4.25 0 0 1-8.5 0z" fill="#C4532F"/>
+  <path d="M14.5 37v-7a5.5 5.5 0 0 1 11 0v7z" fill="#F4E3C3" stroke="#C4532F" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>

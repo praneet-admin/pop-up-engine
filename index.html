@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pop-Up Engine: a local demo that pairs venues with spare space and local makers looking for somewhere to run an activity. Fictional data, stored only in this browser.">
+  <meta name="theme-color" content="#15173a">
+  <title>Pop-Up Engine (local demo)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E %3Crect width='32' height='32' rx='8' fill='%2315173a'/%3E %3Cg transform='translate(3 2.6) scale(0.65)'%3E %3Cpath d='M8 6h12v12H3z' fill='%231F6F6B'/%3E %3Cpath d='M20 6h12l5 12H20z' fill='%23C4532F'/%3E %3Cpath d='M3 18h8.5a4.25 4.25 0 0 1-8.5 0zM11.5 18H20a4.25 4.25 0 0 1-8.5 0z' fill='%231F6F6B'/%3E %3Cpath d='M20 18h8.5a4.25 4.25 0 0 1-8.5 0zM28.5 18H37a4.25 4.25 0 0 1-8.5 0z' fill='%23C4532F'/%3E %3Cpath d='M14.5 37v-7a5.5 5.5 0 0 1 11 0v7z' fill='%23F4E3C3' stroke='%23C4532F' stroke-width='1.4'/%3E %3C/g%3E %3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css?v=45">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <p class="top__strip" role="note">
+    <span class="top__strip-tag">Demo</span>
+    Fictional businesses in the made-up town of Larkfield. Saved only in this browser. Estimates are not quotes, and nothing is booked, paid or sent.
+  </p>
+  <header class="top">
+    <div class="top__bar wrap">
+      <a class="brand" href="#story" aria-label="Pop-Up Engine, go to the story">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M8 6h12v12H3z" fill="#1F6F6B"/>
+          <path d="M20 6h12l5 12H20z" fill="#C4532F"/>
+          <path d="M3 18h8.5a4.25 4.25 0 0 1-8.5 0zM11.5 18H20a4.25 4.25 0 0 1-8.5 0z" fill="#1F6F6B"/>
+          <path d="M20 18h8.5a4.25 4.25 0 0 1-8.5 0zM28.5 18H37a4.25 4.25 0 0 1-8.5 0z" fill="#C4532F"/>
+          <path d="M14.5 37v-7a5.5 5.5 0 0 1 11 0v7z" fill="#F4E3C3" stroke="#C4532F" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">Pop-Up Engine</span>
+      </a>
+      <nav class="tabs" aria-label="Sections">
+        <div role="tablist" aria-label="Sections" id="tablist">
+          <button type="button" role="tab" id="tab-story" aria-controls="story" data-view="story">Story</button>
+          <button type="button" role="tab" id="tab-matches" aria-controls="panel" data-view="matches">Matches <span class="tabs__count" id="count-matches"></span></button>
+          <button type="button" role="tab" id="tab-opportunities" aria-controls="panel" data-view="opportunities">Venues &amp; activities <span class="tabs__count" id="count-opportunities"></span></button>
+          <button type="button" role="tab" id="tab-proposals" aria-controls="panel" data-view="proposals">Proposals <span class="tabs__count" id="count-proposals"></span></button>
+          <button type="button" role="tab" id="tab-rules" aria-controls="panel" data-view="rules">How it works</button>
+        </div>
+      </nav>
+      <div class="top__actions">
+        <button type="button" class="btn btn--ghost-dark btn--small" data-action="open-settings" id="btn-settings">Assumptions</button>
+        <button type="button" class="btn btn--ghost-dark btn--small" data-action="open-data" id="btn-data">Demo data</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="notice" class="notice-slot wrap"></div>
+
+  <main id="main" tabindex="-1">
+    <section id="story" class="story" role="tabpanel" aria-labelledby="tab-story" hidden></section>
+    <div id="panel" role="tabpanel" tabindex="-1" aria-labelledby="tab-matches"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Pop-Up Engine is a portfolio demo. It runs entirely in your browser: no accounts, servers or tracking.</p>
+    </div>
+  </footer>
+
+  <dialog id="dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="confirm" class="dialog dialog--small" aria-labelledby="confirm-title" aria-describedby="confirm-body"></dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript><p class="wrap">Pop-Up Engine needs JavaScript turned on to run.</p></noscript>
+
+  <script src="js/rules.js?v=45"></script>
+  <script src="js/seed.js?v=45"></script>
+  <script src="js/store.js?v=45"></script>
+  <script src="assets/story/desktop/frames.js?v=45"></script>
+  <script src="assets/story/portrait/frames.js?v=45"></script>
+  <script src="js/story.js?v=45"></script>
+  <script src="js/app.js?v=45"></script>
+</body>
+</html>
